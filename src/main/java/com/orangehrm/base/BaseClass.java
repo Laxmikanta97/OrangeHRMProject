@@ -138,9 +138,10 @@ public class BaseClass {
 		return actionDriver.get();
 	}
 
-	public void setDriver(ThreadLocal<WebDriver> driver) {
-		this.driver = driver;
-	}
+	/*
+	 * public void setDriver(ThreadLocal<WebDriver> driver) { this.driver = driver;
+	 * }
+	 */
 
 	// static wait for pause
 	public void staticWait(int seconds) {
