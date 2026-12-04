@@ -1134,3 +1134,11 @@ Session ID: ecf1b4659a2bf83851322c0ae093d44a
 2026-12-03 23:56:58 [TestNG-test=OrangeHRMTest-2] FATAL BaseClass - This is a fatal message
 2026-12-03 23:58:18 [TestNG-test=OrangeHRMTest-2] ERROR BaseClass - This is a error message
 2026-12-03 23:58:18 [TestNG-test=OrangeHRMTest-2] FATAL BaseClass - This is a fatal message
+2026-12-04 22:46:54 [TestNG-test=OrangeHRMTest-2] ERROR BaseClass - This is a error message
+2026-12-04 22:46:54 [TestNG-test=OrangeHRMTest-2] FATAL BaseClass - This is a fatal message
+2026-12-04 22:47:57 [TestNG-test=OrangeHRMTest-2] ERROR BaseClass - This is a error message
+2026-12-04 22:47:57 [TestNG-test=OrangeHRMTest-2] FATAL BaseClass - This is a fatal message
+2026-12-04 22:50:48 [TestNG-test=OrangeHRMTest-2] ERROR BaseClass - This is a error message
+2026-12-04 22:50:48 [TestNG-test=OrangeHRMTest-2] FATAL BaseClass - This is a fatal message
+2026-12-04 22:57:32 [TestNG-test=OrangeHRMTest-2] ERROR BaseClass - This is a error message
+2026-12-04 22:57:32 [TestNG-test=OrangeHRMTest-2] FATAL BaseClass - This is a fatal message

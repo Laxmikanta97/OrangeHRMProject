@@ -1,31 +1,126 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+<testng-results retried="2" ignored="0" total="4" passed="1" failed="1" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-12-03T23:57:59 IST" name="OrangeHRMSuite" finished-at="2026-12-03T23:58:34 IST" duration-ms="35060">
+  <suite started-at="2026-12-04T22:57:26 IST" name="OrangeHRMSuite" finished-at="2026-12-04T22:57:40 IST" duration-ms="13950">
     <groups>
     </groups>
-    <test started-at="2026-12-03T23:57:59 IST" name="OrangeHRMTest" finished-at="2026-12-03T23:58:34 IST" duration-ms="35060">
+    <test started-at="2026-12-04T22:57:26 IST" name="OrangeHRMTest" finished-at="2026-12-04T22:57:40 IST" duration-ms="13950">
       <class name="com.orangehrm.test.ApiTest">
-        <test-method signature="VerifyGetUserAPI()[pri:0, instance:com.orangehrm.test.ApiTest@6e0f5f7f]" started-at="2026-12-03T23:57:59 IST" name="VerifyGetUserAPI" finished-at="2026-12-03T23:58:02 IST" duration-ms="2793" status="PASS">
+        <test-method retried="true" signature="VerifyGetUserAPI()[pri:0, instance:com.orangehrm.test.ApiTest@434a63ab]" started-at="2026-12-04T22:57:26 IST" name="VerifyGetUserAPI" finished-at="2026-12-04T22:57:30 IST" duration-ms="3276" status="SKIP">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[The following asserts failed:
+Status code is not as Expectd expected [true] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: The following asserts failed:
+Status code is not as Expectd expected [true] but found [false]
+at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:47)
+at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:31)
+at com.orangehrm.test.ApiTest.VerifyGetUserAPI(ApiTest.java:57)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+at org.testng.internal.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:133)
+at org.testng.internal.TestInvoker.invokeMethod(TestInvoker.java:598)
+at org.testng.internal.TestInvoker.invokeTestMethod(TestInvoker.java:173)
+at org.testng.internal.MethodRunner.runInSequence(MethodRunner.java:46)
+at org.testng.internal.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:824)
+at org.testng.internal.TestInvoker.invokeTestMethods(TestInvoker.java:146)
+at org.testng.internal.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:146)
+at org.testng.internal.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+at java.base/java.lang.Thread.run(Thread.java:840)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- VerifyGetUserAPI -->
+        <test-method retried="true" signature="VerifyGetUserAPI()[pri:0, instance:com.orangehrm.test.ApiTest@434a63ab]" started-at="2026-12-04T22:57:30 IST" name="VerifyGetUserAPI" finished-at="2026-12-04T22:57:30 IST" duration-ms="113" status="SKIP">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[The following asserts failed:
+Status code is not as Expectd expected [true] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: The following asserts failed:
+Status code is not as Expectd expected [true] but found [false]
+at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:47)
+at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:31)
+at com.orangehrm.test.ApiTest.VerifyGetUserAPI(ApiTest.java:57)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+at org.testng.internal.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:133)
+at org.testng.internal.TestInvoker.invokeMethod(TestInvoker.java:598)
+at org.testng.internal.TestInvoker.retryFailed(TestInvoker.java:213)
+at org.testng.internal.MethodRunner.runInSequence(MethodRunner.java:58)
+at org.testng.internal.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:824)
+at org.testng.internal.TestInvoker.invokeTestMethods(TestInvoker.java:146)
+at org.testng.internal.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:146)
+at org.testng.internal.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+at java.base/java.lang.Thread.run(Thread.java:840)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- VerifyGetUserAPI -->
+        <test-method signature="VerifyGetUserAPI()[pri:0, instance:com.orangehrm.test.ApiTest@434a63ab]" started-at="2026-12-04T22:57:30 IST" name="VerifyGetUserAPI" finished-at="2026-12-04T22:57:30 IST" duration-ms="87" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[The following asserts failed:
+Status code is not as Expectd expected [true] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: The following asserts failed:
+Status code is not as Expectd expected [true] but found [false]
+at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:47)
+at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:31)
+at com.orangehrm.test.ApiTest.VerifyGetUserAPI(ApiTest.java:57)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+at org.testng.internal.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:133)
+at org.testng.internal.TestInvoker.invokeMethod(TestInvoker.java:598)
+at org.testng.internal.TestInvoker.retryFailed(TestInvoker.java:213)
+at org.testng.internal.MethodRunner.runInSequence(MethodRunner.java:58)
+at org.testng.internal.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:824)
+at org.testng.internal.TestInvoker.invokeTestMethods(TestInvoker.java:146)
+at org.testng.internal.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:146)
+at org.testng.internal.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+at java.base/java.lang.Thread.run(Thread.java:840)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
           <reporter-output>
           </reporter-output>
         </test-method> <!-- VerifyGetUserAPI -->
       </class> <!-- com.orangehrm.test.ApiTest -->
       <class name="com.orangehrm.test.DBVerificationTest">
-        <test-method is-config="true" signature="loadConfig()[pri:0, instance:com.orangehrm.test.DBVerificationTest@e84a8e1]" started-at="2026-12-03T23:57:59 IST" name="loadConfig" finished-at="2026-12-03T23:57:59 IST" duration-ms="17" status="PASS">
+        <test-method is-config="true" signature="loadConfig()[pri:0, instance:com.orangehrm.test.DBVerificationTest@e84a8e1]" started-at="2026-12-04T22:57:26 IST" name="loadConfig" finished-at="2026-12-04T22:57:26 IST" duration-ms="20" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- loadConfig -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:com.orangehrm.test.DBVerificationTest@e84a8e1]" started-at="2026-12-03T23:58:00 IST" name="setup" finished-at="2026-12-03T23:58:18 IST" duration-ms="18365" status="PASS">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.orangehrm.test.DBVerificationTest@e84a8e1]" started-at="2026-12-04T22:57:27 IST" name="setup" finished-at="2026-12-04T22:57:32 IST" duration-ms="4678" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method is-config="true" signature="setupPages()[pri:0, instance:com.orangehrm.test.DBVerificationTest@e84a8e1]" started-at="2026-12-03T23:58:18 IST" name="setupPages" finished-at="2026-12-03T23:58:18 IST" duration-ms="4" status="PASS">
+        <test-method is-config="true" signature="setupPages()[pri:0, instance:com.orangehrm.test.DBVerificationTest@e84a8e1]" started-at="2026-12-04T22:57:32 IST" name="setupPages" finished-at="2026-12-04T22:57:32 IST" duration-ms="3" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setupPages -->
-        <test-method signature="verifyEmployeeNameVerificationFromDB(java.lang.String,java.lang.String)[pri:0, instance:com.orangehrm.test.DBVerificationTest@e84a8e1]" started-at="2026-12-03T23:58:18 IST" name="verifyEmployeeNameVerificationFromDB" data-provider="emplVerification" finished-at="2026-12-03T23:58:33 IST" duration-ms="14839" status="PASS">
+        <test-method signature="verifyEmployeeNameVerificationFromDB(java.lang.String,java.lang.String)[pri:0, instance:com.orangehrm.test.DBVerificationTest@e84a8e1]" started-at="2026-12-04T22:57:32 IST" name="verifyEmployeeNameVerificationFromDB" data-provider="emplVerification" finished-at="2026-12-04T22:57:39 IST" duration-ms="7496" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -41,7 +136,7 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyEmployeeNameVerificationFromDB -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.orangehrm.test.DBVerificationTest@e84a8e1]" started-at="2026-12-03T23:58:33 IST" name="tearDown" finished-at="2026-12-03T23:58:34 IST" duration-ms="329" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.orangehrm.test.DBVerificationTest@e84a8e1]" started-at="2026-12-04T22:57:40 IST" name="tearDown" finished-at="2026-12-04T22:57:40 IST" duration-ms="261" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
