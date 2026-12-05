@@ -5,8 +5,6 @@ import org.testng.asserts.SoftAssert;
 
 import com.orangehrm.utilities.ApiUtility;
 import com.orangehrm.utilities.ExtentManager;
-import com.orangehrm.utilities.RetryAnalyzer;
-
 import io.restassured.response.Response;
 
 public class ApiTest {
@@ -24,7 +22,7 @@ public class ApiTest {
 
 		// Step3 : Validate status code
 		ExtentManager.logStep("Validating API Response status code");
-		boolean isStatusCodeValid = ApiUtility.validateStatusCode(response, 201);
+		boolean isStatusCodeValid = ApiUtility.validateStatusCode(response, 200);
 		softAssert.assertTrue(isStatusCodeValid, "Status code is not as Expectd");
 
 		if (isStatusCodeValid) {

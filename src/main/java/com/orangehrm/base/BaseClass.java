@@ -9,8 +9,11 @@ import java.util.concurrent.locks.LockSupport;
 import org.apache.logging.log4j.Logger;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.chrome.ChromeDriver;
+import org.openqa.selenium.chrome.ChromeOptions;
 import org.openqa.selenium.edge.EdgeDriver;
+import org.openqa.selenium.edge.EdgeOptions;
 import org.openqa.selenium.firefox.FirefoxDriver;
+import org.openqa.selenium.firefox.FirefoxOptions;
 import org.testng.annotations.AfterMethod;
 import org.testng.annotations.BeforeMethod;
 import org.testng.annotations.BeforeSuite;
@@ -69,15 +72,38 @@ public class BaseClass {
 		String browser = prop.getProperty("browser");
 
 		if (browser.equalsIgnoreCase("chrome")) {
-			driver.set(new ChromeDriver());
+			ChromeOptions options = new ChromeOptions();
+			options.addArguments("--headless=new");
+		    //options.addArguments("--window-size=1920,1080");
+		    options.addArguments("--disable-notifications");
+		    options.addArguments("--disable-dev-shm-usage");
+		    options.addArguments("--no-sandbox");
+		    options.addArguments("--disable-gpu");
+		    driver.set(new ChromeDriver(options));
 			ExtentManager.registerDriver(getDriver());
 			logger.info("ChromeDriver Instance is created.");
 		} else if (browser.equalsIgnoreCase("firefox")) {
-			driver.set(new FirefoxDriver());
+			FirefoxOptions options = new FirefoxOptions();
+			options.addArguments("--headless"); // run firefox in headless mode
+			options.addArguments("--disable-gpu"); // Disable GPU rendering( in headless mode )
+			options.addArguments("--window-size=1920,1080");// set window size
+			options.addArguments("--disable-notifications"); // Disable browser notification
+			options.addArguments("--no-sandbox"); // Required for some CI/CD environments
+			options.addArguments("--disable-dev-shm-usage"); // Prevent crashes in container
+			// driver.set(new FirefoxDriver());
+			driver.set(new FirefoxDriver(options));
 			ExtentManager.registerDriver(getDriver());
 			logger.info("FirefoxDriver Instance is created.");
 		} else if (browser.equalsIgnoreCase("edge")) {
-			driver.set(new EdgeDriver());
+			EdgeOptions options = new EdgeOptions();
+			options.addArguments("--headless"); // run Edge in headless mode
+			options.addArguments("--disable-gpu"); // Disable GPU accelaration
+			options.addArguments("--window-size=1920,1080");// set window size
+			options.addArguments("--disable-notifications"); // Disable browser notification
+			options.addArguments("--no-sandbox"); // Required for some CI/CD environments
+			options.addArguments("--disable-dev-shm-usage"); // Prevent crashes in container
+			// driver.set(new EdgeDriver());
+			driver.set(new EdgeDriver(options));
 			ExtentManager.registerDriver(getDriver());
 			logger.info("EdgeDriver Instance is created.");
 

@@ -6,11 +6,15 @@
   </listeners>
   <test thread-count="5" parallel="classes" name="OrangeHRMTest(failed)">
     <classes>
-      <class name="com.orangehrm.test.ApiTest">
+      <class name="com.orangehrm.test.LoginPageTest">
         <methods>
-          <include name="VerifyGetUserAPI"/>
+          <include name="setup"/>
+          <include name="verifyValidLogintest" invocation-numbers="0 0 0"/>
+          <include name="tearDown"/>
+          <include name="loadConfig"/>
+          <include name="setUpPage"/>
         </methods>
-      </class> <!-- com.orangehrm.test.ApiTest -->
+      </class> <!-- com.orangehrm.test.LoginPageTest -->
     </classes>
   </test> <!-- OrangeHRMTest(failed) -->
 </suite> <!-- Failed suite [OrangeHRMSuite] -->

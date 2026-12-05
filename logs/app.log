@@ -2611,3 +2611,655 @@ Session ID: ecf1b4659a2bf83851322c0ae093d44a
 2026-12-04 22:57:38 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Applied the border with color greento element Element with text: Venk
 2026-12-04 22:57:38 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - text are Matching:VenkequlsVenk
 2026-12-04 22:57:40 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - WebDriver instance is closed
+2026-12-04 23:46:48 [main] INFO  BaseClass - config.properties file loaded
+2026-12-04 23:48:41 [main] INFO  BaseClass - config.properties file loaded
+2026-12-04 23:50:56 [main] INFO  BaseClass - config.properties file loaded
+2026-12-04 23:51:53 [main] INFO  BaseClass - config.properties file loaded
+2026-12-04 23:51:57 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - ChromeDriver Instance is created.
+2026-12-04 23:52:01 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - WebDriver Initialized and Browser Maximized
+2026-12-04 23:52:01 [TestNG-test=OrangeHRMTest-2] TRACE BaseClass - This is a Trace message
+2026-12-04 23:52:01 [TestNG-test=OrangeHRMTest-2] DEBUG BaseClass - This is a debug message
+2026-12-04 23:52:01 [TestNG-test=OrangeHRMTest-2] WARN  BaseClass - This is a warm message
+2026-12-04 23:52:01 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - WebDriver Instance is created
+2026-12-04 23:52:01 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - Action driver initialised for thread :21
+2026-12-04 23:52:01 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - WebDriver Instance is created
+2026-12-04 23:52:01 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Applied the border with color greento element Element with name: username
+2026-12-04 23:52:01 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Entered text on Element with name: username-->orangehrm_laxmikanta97
+2026-12-04 23:52:01 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Applied the border with color greento element Element with name: password
+2026-12-04 23:52:01 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Entered text on Element with name: password-->Luvupk97@
+2026-12-04 23:52:01 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Applied the border with color greento element Element with text: Login
+2026-12-04 23:52:01 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - clicked an element-->Element with text: Login
+2026-12-04 23:52:02 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Applied the border with color greento element Element with text: PIM
+2026-12-04 23:52:03 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - clicked an element-->Element with text: PIM
+2026-12-04 23:52:03 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Applied the border with color greento element Element with placeholder: Type for hints...
+2026-12-04 23:52:03 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Entered text on Element with placeholder: Type for hints...-->Karthick
+2026-12-04 23:52:03 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Applied the border with color greento element Element with text: Search
+2026-12-04 23:52:04 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - clicked an element-->Element with text: Search
+2026-12-04 23:52:04 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Applied the border with color greento element Element with text: Karthick
+2026-12-04 23:52:05 [TestNG-test=OrangeHRMTest-2] INFO  DBConnection - Starting DB connection......
+2026-12-04 23:52:05 [TestNG-test=OrangeHRMTest-2] INFO  DBConnection - DB connection successfull
+2026-12-04 23:52:05 [TestNG-test=OrangeHRMTest-2] INFO  DBConnection - Query executing:SELECT emp_firstname,emp_middle_name,emp_lastname FROM hs_hr_employee WHERE employee_id=2
+2026-12-04 23:52:05 [TestNG-test=OrangeHRMTest-2] INFO  DBConnection - Employee data fetched
+2026-12-04 23:52:05 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Applied the border with color greento element Element with text: Karthick
+2026-12-04 23:52:05 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - text are Matching:KarthickequlsKarthick
+2026-12-04 23:52:06 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Applied the border with color greento element Element with text: Venk
+2026-12-04 23:52:06 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - text are Matching:VenkequlsVenk
+2026-12-04 23:52:08 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - WebDriver instance is closed
+2026-12-04 23:59:07 [main] INFO  BaseClass - config.properties file loaded
+2026-12-04 23:59:10 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - ChromeDriver Instance is created.
+2026-12-04 23:59:12 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - WebDriver Initialized and Browser Maximized
+2026-12-04 23:59:12 [TestNG-test=OrangeHRMTest-2] TRACE BaseClass - This is a Trace message
+2026-12-04 23:59:12 [TestNG-test=OrangeHRMTest-2] DEBUG BaseClass - This is a debug message
+2026-12-04 23:59:12 [TestNG-test=OrangeHRMTest-2] WARN  BaseClass - This is a warm message
+2026-12-04 23:59:12 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - WebDriver Instance is created
+2026-12-04 23:59:12 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - Action driver initialised for thread :21
+2026-12-04 23:59:12 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - WebDriver Instance is created
+2026-12-04 23:59:12 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Applied the border with color greento element Element with name: username
+2026-12-04 23:59:13 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Entered text on Element with name: username-->orangehrm_laxmikanta97
+2026-12-04 23:59:13 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Applied the border with color greento element Element with name: password
+2026-12-04 23:59:13 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Entered text on Element with name: password-->Luvupk97@
+2026-12-04 23:59:13 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Applied the border with color greento element Element with text: Login
+2026-12-04 23:59:13 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - clicked an element-->Element with text: Login
+2026-12-04 23:59:14 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Applied the border with color greento element Element located using: By.xpath: //span[text()='PIM']
+2026-12-05 00:00:14 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Applied the border with color redto element Element located using: By.xpath: //span[text()='PIM']
+2026-12-05 00:01:15 [TestNG-test=OrangeHRMTest-2] WARN  ActionDriver - Failed to apply the border to an element: Unable to describe element due to error: no such element: Unable to locate element: {"method":"xpath","selector":"//label[text()='Employee Name']/parent::div/following-sibling::div/div/div/input"}
+  (Session info: chrome=158.0.8127.108)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.9'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [56454dd42b2a2b627f415ecd1f6beb72, findElement {using=xpath, value=//label[text()='Employee Name']/parent::div/following-sibling::div/div/div/input}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.108, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\hp\AppData\Local\T...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:50602}, goog:processID: 16828, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:50602/devtoo..., se:cdpVersion: 158.0.8127.108, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 56454dd42b2a2b627f415ecd1f6beb72
+2026-12-05 00:03:00 [main] INFO  BaseClass - config.properties file loaded
+2026-12-05 00:03:02 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - ChromeDriver Instance is created.
+2026-12-05 00:03:05 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - WebDriver Initialized and Browser Maximized
+2026-12-05 00:03:05 [TestNG-test=OrangeHRMTest-1] TRACE BaseClass - This is a Trace message
+2026-12-05 00:03:05 [TestNG-test=OrangeHRMTest-1] DEBUG BaseClass - This is a debug message
+2026-12-05 00:03:05 [TestNG-test=OrangeHRMTest-1] WARN  BaseClass - This is a warm message
+2026-12-05 00:03:05 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - WebDriver Instance is created
+2026-12-05 00:03:05 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - Action driver initialised for thread :20
+2026-12-05 00:03:05 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - WebDriver Instance is created
+2026-12-05 00:03:05 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Applied the border with color greento element Element with name: username
+2026-12-05 00:03:05 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Entered text on Element with name: username-->orangehrm_laxmikanta97
+2026-12-05 00:03:05 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Applied the border with color greento element Element with name: password
+2026-12-05 00:03:05 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Entered text on Element with name: password-->Luvupk97@
+2026-12-05 00:03:05 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Applied the border with color greento element Element with text: Login
+2026-12-05 00:03:05 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - clicked an element-->Element with text: Login
+2026-12-05 00:03:06 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Applied the border with color greento element Element located using: By.xpath: //span[text()='PIM']
+2026-12-05 00:04:06 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Applied the border with color redto element Element located using: By.xpath: //span[text()='PIM']
+2026-12-05 00:05:06 [TestNG-test=OrangeHRMTest-1] WARN  ActionDriver - Failed to apply the border to an element: Unable to describe element due to error: no such element: Unable to locate element: {"method":"xpath","selector":"//label[text()='Employee Name']/parent::div/following-sibling::div/div/div/input"}
+  (Session info: chrome=158.0.8127.108)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.9'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [f7c4f9c71fe153ce55b43149627052ce, findElement {value=//label[text()='Employee Name']/parent::div/following-sibling::div/div/div/input, using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.108, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\hp\AppData\Local\T...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:56532}, goog:processID: 2140, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:56532/devtoo..., se:cdpVersion: 158.0.8127.108, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: f7c4f9c71fe153ce55b43149627052ce
+2026-12-05 00:07:07 [TestNG-test=OrangeHRMTest-1] WARN  ActionDriver - Failed to apply the border to an element: Unable to describe element due to error: no such element: Unable to locate element: {"method":"xpath","selector":"//label[text()='Employee Name']/parent::div/following-sibling::div/div/div/input"}
+  (Session info: chrome=158.0.8127.108)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.9'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [f7c4f9c71fe153ce55b43149627052ce, findElement {value=//label[text()='Employee Name']/parent::div/following-sibling::div/div/div/input, using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.108, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\hp\AppData\Local\T...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:56532}, goog:processID: 2140, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:56532/devtoo..., se:cdpVersion: 158.0.8127.108, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: f7c4f9c71fe153ce55b43149627052ce
+2026-12-05 00:08:37 [TestNG-test=OrangeHRMTest-1] WARN  ActionDriver - Failed to apply the border to an element: Unable to describe element due to error: no such element: Unable to locate element: {"method":"xpath","selector":"//button[@type='submit']"}
+  (Session info: chrome=158.0.8127.108)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.9'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [f7c4f9c71fe153ce55b43149627052ce, findElement {value=//button[@type='submit'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.108, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\hp\AppData\Local\T...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:56532}, goog:processID: 2140, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:56532/devtoo..., se:cdpVersion: 158.0.8127.108, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: f7c4f9c71fe153ce55b43149627052ce
+2026-12-05 00:08:51 [main] INFO  BaseClass - config.properties file loaded
+2026-12-05 00:08:52 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - ChromeDriver Instance is created.
+2026-12-05 00:08:55 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - WebDriver Initialized and Browser Maximized
+2026-12-05 00:08:55 [TestNG-test=OrangeHRMTest-1] TRACE BaseClass - This is a Trace message
+2026-12-05 00:08:55 [TestNG-test=OrangeHRMTest-1] DEBUG BaseClass - This is a debug message
+2026-12-05 00:08:55 [TestNG-test=OrangeHRMTest-1] WARN  BaseClass - This is a warm message
+2026-12-05 00:08:55 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - WebDriver Instance is created
+2026-12-05 00:08:55 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - Action driver initialised for thread :18
+2026-12-05 00:08:55 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - WebDriver instance is closed
+2026-12-05 00:09:35 [main] INFO  BaseClass - config.properties file loaded
+2026-12-05 00:09:37 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - ChromeDriver Instance is created.
+2026-12-05 00:09:39 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - WebDriver Initialized and Browser Maximized
+2026-12-05 00:09:39 [TestNG-test=OrangeHRMTest-1] TRACE BaseClass - This is a Trace message
+2026-12-05 00:09:39 [TestNG-test=OrangeHRMTest-1] DEBUG BaseClass - This is a debug message
+2026-12-05 00:09:39 [TestNG-test=OrangeHRMTest-1] WARN  BaseClass - This is a warm message
+2026-12-05 00:09:39 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - WebDriver Instance is created
+2026-12-05 00:09:39 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - Action driver initialised for thread :18
+2026-12-05 00:09:39 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - WebDriver instance is closed
+2026-12-05 00:09:40 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - ChromeDriver Instance is created.
+2026-12-05 00:09:42 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - WebDriver Initialized and Browser Maximized
+2026-12-05 00:09:42 [TestNG-test=OrangeHRMTest-1] TRACE BaseClass - This is a Trace message
+2026-12-05 00:09:42 [TestNG-test=OrangeHRMTest-1] DEBUG BaseClass - This is a debug message
+2026-12-05 00:09:42 [TestNG-test=OrangeHRMTest-1] WARN  BaseClass - This is a warm message
+2026-12-05 00:09:42 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - WebDriver Instance is created
+2026-12-05 00:09:42 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - Action driver initialised for thread :18
+2026-12-05 00:09:43 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - WebDriver instance is closed
+2026-12-05 00:09:43 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - ChromeDriver Instance is created.
+2026-12-05 00:09:46 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - WebDriver Initialized and Browser Maximized
+2026-12-05 00:09:46 [TestNG-test=OrangeHRMTest-1] TRACE BaseClass - This is a Trace message
+2026-12-05 00:09:46 [TestNG-test=OrangeHRMTest-1] DEBUG BaseClass - This is a debug message
+2026-12-05 00:09:46 [TestNG-test=OrangeHRMTest-1] WARN  BaseClass - This is a warm message
+2026-12-05 00:09:46 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - WebDriver Instance is created
+2026-12-05 00:09:46 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - Action driver initialised for thread :18
+2026-12-05 00:09:46 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - WebDriver instance is closed
+2026-12-05 00:11:25 [main] INFO  BaseClass - config.properties file loaded
+2026-12-05 00:11:28 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - ChromeDriver Instance is created.
+2026-12-05 00:11:28 [TestNG-test=OrangeHRMTest-4] INFO  BaseClass - ChromeDriver Instance is created.
+2026-12-05 00:11:28 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - ChromeDriver Instance is created.
+2026-12-05 00:11:31 [TestNG-test=OrangeHRMTest-4] INFO  BaseClass - WebDriver Initialized and Browser Maximized
+2026-12-05 00:11:31 [TestNG-test=OrangeHRMTest-4] TRACE BaseClass - This is a Trace message
+2026-12-05 00:11:31 [TestNG-test=OrangeHRMTest-4] DEBUG BaseClass - This is a debug message
+2026-12-05 00:11:31 [TestNG-test=OrangeHRMTest-4] WARN  BaseClass - This is a warm message
+2026-12-05 00:11:31 [TestNG-test=OrangeHRMTest-4] INFO  ActionDriver - WebDriver Instance is created
+2026-12-05 00:11:31 [TestNG-test=OrangeHRMTest-4] INFO  BaseClass - Action driver initialised for thread :26
+2026-12-05 00:11:31 [TestNG-test=OrangeHRMTest-4] INFO  ActionDriver - WebDriver Instance is created
+2026-12-05 00:11:31 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - WebDriver Initialized and Browser Maximized
+2026-12-05 00:11:31 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - WebDriver Initialized and Browser Maximized
+2026-12-05 00:11:31 [TestNG-test=OrangeHRMTest-1] TRACE BaseClass - This is a Trace message
+2026-12-05 00:11:31 [TestNG-test=OrangeHRMTest-2] TRACE BaseClass - This is a Trace message
+2026-12-05 00:11:31 [TestNG-test=OrangeHRMTest-1] DEBUG BaseClass - This is a debug message
+2026-12-05 00:11:31 [TestNG-test=OrangeHRMTest-2] DEBUG BaseClass - This is a debug message
+2026-12-05 00:11:31 [TestNG-test=OrangeHRMTest-1] WARN  BaseClass - This is a warm message
+2026-12-05 00:11:31 [TestNG-test=OrangeHRMTest-2] WARN  BaseClass - This is a warm message
+2026-12-05 00:11:31 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - WebDriver Instance is created
+2026-12-05 00:11:31 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - WebDriver Instance is created
+2026-12-05 00:11:31 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - Action driver initialised for thread :24
+2026-12-05 00:11:31 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - Action driver initialised for thread :23
+2026-12-05 00:11:31 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - WebDriver Instance is created
+2026-12-05 00:11:31 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - WebDriver Instance is created
+2026-12-05 00:11:31 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Applied the border with color greento element Element with name: username
+2026-12-05 00:11:31 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Applied the border with color greento element Element with name: username
+2026-12-05 00:11:31 [TestNG-test=OrangeHRMTest-4] INFO  ActionDriver - Applied the border with color greento element Element with name: username
+2026-12-05 00:11:31 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Entered text on Element with name: username-->admin1
+2026-12-05 00:11:31 [TestNG-test=OrangeHRMTest-4] INFO  ActionDriver - Entered text on Element with name: username-->orangehrm_laxmikanta97
+2026-12-05 00:11:31 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Entered text on Element with name: username-->orangehrm_laxmikanta97
+2026-12-05 00:11:31 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Applied the border with color greento element Element with name: password
+2026-12-05 00:11:31 [TestNG-test=OrangeHRMTest-4] INFO  ActionDriver - Applied the border with color greento element Element with name: password
+2026-12-05 00:11:31 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Applied the border with color greento element Element with name: password
+2026-12-05 00:11:32 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Entered text on Element with name: password-->Luvupk97@
+2026-12-05 00:11:32 [TestNG-test=OrangeHRMTest-4] INFO  ActionDriver - Entered text on Element with name: password-->Luvupk97@
+2026-12-05 00:11:32 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Entered text on Element with name: password-->admin123
+2026-12-05 00:11:32 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Applied the border with color greento element Element with text: Login
+2026-12-05 00:11:32 [TestNG-test=OrangeHRMTest-4] INFO  ActionDriver - Applied the border with color greento element Element with text: Login
+2026-12-05 00:11:32 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Applied the border with color greento element Element with text: Login
+2026-12-05 00:11:32 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - clicked an element-->Element with text: Login
+2026-12-05 00:11:33 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Applied the border with color greento element Element with text: Invalid credentials
+2026-12-05 00:11:33 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - text are Matching:Invalid credentialsequlsInvalid credentials
+2026-12-05 00:11:33 [TestNG-test=OrangeHRMTest-4] INFO  ActionDriver - clicked an element-->Element with text: Login
+2026-12-05 00:11:33 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - clicked an element-->Element with text: Login
+2026-12-05 00:11:33 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - WebDriver instance is closed
+2026-12-05 00:11:34 [TestNG-test=OrangeHRMTest-4] INFO  ActionDriver - Applied the border with color greento element Element located using: By.xpath: //span[text()='PIM']
+2026-12-05 00:11:34 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - ChromeDriver Instance is created.
+2026-12-05 00:11:37 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - WebDriver Initialized and Browser Maximized
+2026-12-05 00:11:37 [TestNG-test=OrangeHRMTest-1] TRACE BaseClass - This is a Trace message
+2026-12-05 00:11:37 [TestNG-test=OrangeHRMTest-1] DEBUG BaseClass - This is a debug message
+2026-12-05 00:11:37 [TestNG-test=OrangeHRMTest-1] WARN  BaseClass - This is a warm message
+2026-12-05 00:11:37 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - WebDriver Instance is created
+2026-12-05 00:11:37 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - Action driver initialised for thread :23
+2026-12-05 00:11:37 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - WebDriver Instance is created
+2026-12-05 00:11:37 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Applied the border with color greento element Element with name: username
+2026-12-05 00:11:37 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Entered text on Element with name: username-->orangehrm_laxmikanta97
+2026-12-05 00:11:37 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Applied the border with color greento element Element with name: password
+2026-12-05 00:11:37 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Entered text on Element with name: password-->Luvupk97@
+2026-12-05 00:11:38 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Applied the border with color greento element Element with text: Login
+2026-12-05 00:11:38 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - clicked an element-->Element with text: Login
+2026-12-05 00:12:03 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Applied the border with color greento element Element located using: By.xpath: //div[@class='oxd-brand-banner']//img
+2026-12-05 00:12:03 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Element is displayed Element located using: By.xpath: //div[@class='oxd-brand-banner']//img
+2026-12-05 00:12:04 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - WebDriver instance is closed
+2026-12-05 00:12:04 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - ChromeDriver Instance is created.
+2026-12-05 00:12:07 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - WebDriver Initialized and Browser Maximized
+2026-12-05 00:12:07 [TestNG-test=OrangeHRMTest-2] TRACE BaseClass - This is a Trace message
+2026-12-05 00:12:07 [TestNG-test=OrangeHRMTest-2] DEBUG BaseClass - This is a debug message
+2026-12-05 00:12:07 [TestNG-test=OrangeHRMTest-2] WARN  BaseClass - This is a warm message
+2026-12-05 00:12:07 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - WebDriver Instance is created
+2026-12-05 00:12:07 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - Action driver initialised for thread :24
+2026-12-05 00:12:07 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - WebDriver Instance is created
+2026-12-05 00:12:07 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Applied the border with color greento element Element with name: username
+2026-12-05 00:12:07 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Entered text on Element with name: username-->orangehrm_laxmikanta97
+2026-12-05 00:12:07 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Applied the border with color greento element Element with name: password
+2026-12-05 00:12:07 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Entered text on Element with name: password-->Luvupk97@
+2026-12-05 00:12:07 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Applied the border with color greento element Element with text: Login
+2026-12-05 00:12:07 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - clicked an element-->Element with text: Login
+2026-12-05 00:12:08 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Applied the border with color greento element Element located using: By.xpath: //span[text()='Admin']
+2026-12-05 00:12:08 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Element is displayed Element located using: By.xpath: //span[text()='Admin']
+2026-12-05 00:12:08 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - WebDriver instance is closed
+2026-12-05 00:12:09 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - ChromeDriver Instance is created.
+2026-12-05 00:12:11 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - WebDriver Initialized and Browser Maximized
+2026-12-05 00:12:11 [TestNG-test=OrangeHRMTest-1] TRACE BaseClass - This is a Trace message
+2026-12-05 00:12:11 [TestNG-test=OrangeHRMTest-1] DEBUG BaseClass - This is a debug message
+2026-12-05 00:12:11 [TestNG-test=OrangeHRMTest-1] WARN  BaseClass - This is a warm message
+2026-12-05 00:12:11 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - WebDriver Instance is created
+2026-12-05 00:12:11 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - Action driver initialised for thread :23
+2026-12-05 00:12:11 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - WebDriver Instance is created
+2026-12-05 00:12:11 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Applied the border with color greento element Element with name: username
+2026-12-05 00:12:11 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Entered text on Element with name: username-->orangehrm_laxmikanta97
+2026-12-05 00:12:11 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Applied the border with color greento element Element with name: password
+2026-12-05 00:12:11 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Entered text on Element with name: password-->Luvupk97@
+2026-12-05 00:12:12 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Applied the border with color greento element Element with text: Login
+2026-12-05 00:12:12 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - clicked an element-->Element with text: Login
+2026-12-05 00:12:34 [TestNG-test=OrangeHRMTest-4] INFO  ActionDriver - Applied the border with color redto element Element located using: By.xpath: //span[text()='PIM']
+2026-12-05 00:12:38 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Applied the border with color greento element Element located using: By.xpath: //div[@class='oxd-brand-banner']//img
+2026-12-05 00:12:38 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Element is displayed Element located using: By.xpath: //div[@class='oxd-brand-banner']//img
+2026-12-05 00:12:38 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - WebDriver instance is closed
+2026-12-05 00:12:39 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - ChromeDriver Instance is created.
+2026-12-05 00:12:41 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - WebDriver Initialized and Browser Maximized
+2026-12-05 00:12:41 [TestNG-test=OrangeHRMTest-2] TRACE BaseClass - This is a Trace message
+2026-12-05 00:12:41 [TestNG-test=OrangeHRMTest-2] DEBUG BaseClass - This is a debug message
+2026-12-05 00:12:41 [TestNG-test=OrangeHRMTest-2] WARN  BaseClass - This is a warm message
+2026-12-05 00:12:41 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - WebDriver Instance is created
+2026-12-05 00:12:41 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - Action driver initialised for thread :24
+2026-12-05 00:12:41 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - WebDriver Instance is created
+2026-12-05 00:12:41 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Applied the border with color greento element Element with name: username
+2026-12-05 00:12:41 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Entered text on Element with name: username-->orangehrm_laxmikanta97
+2026-12-05 00:12:41 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Applied the border with color greento element Element with name: password
+2026-12-05 00:12:41 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Entered text on Element with name: password-->Luvupk97@
+2026-12-05 00:12:42 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Applied the border with color greento element Element with text: Login
+2026-12-05 00:12:42 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - clicked an element-->Element with text: Login
+2026-12-05 00:12:42 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Applied the border with color greento element Element located using: By.xpath: //span[text()='Admin']
+2026-12-05 00:12:42 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Element is displayed Element located using: By.xpath: //span[text()='Admin']
+2026-12-05 00:12:42 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - WebDriver instance is closed
+2026-12-05 00:12:43 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - ChromeDriver Instance is created.
+2026-12-05 00:12:45 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - WebDriver Initialized and Browser Maximized
+2026-12-05 00:12:45 [TestNG-test=OrangeHRMTest-1] TRACE BaseClass - This is a Trace message
+2026-12-05 00:12:45 [TestNG-test=OrangeHRMTest-1] DEBUG BaseClass - This is a debug message
+2026-12-05 00:12:45 [TestNG-test=OrangeHRMTest-1] WARN  BaseClass - This is a warm message
+2026-12-05 00:12:45 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - WebDriver Instance is created
+2026-12-05 00:12:45 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - Action driver initialised for thread :23
+2026-12-05 00:12:45 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - WebDriver Instance is created
+2026-12-05 00:12:45 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Applied the border with color greento element Element with name: username
+2026-12-05 00:12:45 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Entered text on Element with name: username-->orangehrm_laxmikanta97
+2026-12-05 00:12:45 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Applied the border with color greento element Element with name: password
+2026-12-05 00:12:45 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Entered text on Element with name: password-->Luvupk97@
+2026-12-05 00:12:46 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Applied the border with color greento element Element with text: Login
+2026-12-05 00:12:46 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - clicked an element-->Element with text: Login
+2026-12-05 00:13:12 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Applied the border with color greento element Element located using: By.xpath: //div[@class='oxd-brand-banner']//img
+2026-12-05 00:13:12 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Element is displayed Element located using: By.xpath: //div[@class='oxd-brand-banner']//img
+2026-12-05 00:13:12 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - WebDriver instance is closed
+2026-12-05 00:13:16 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Applied the border with color greento element Element located using: By.xpath: //span[text()='Admin']
+2026-12-05 00:13:16 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Element is displayed Element located using: By.xpath: //span[text()='Admin']
+2026-12-05 00:13:17 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - WebDriver instance is closed
+2026-12-05 00:13:34 [TestNG-test=OrangeHRMTest-4] WARN  ActionDriver - Failed to apply the border to an element: Unable to describe element due to error: no such element: Unable to locate element: {"method":"xpath","selector":"//label[text()='Employee Name']/parent::div/following-sibling::div/div/div/input"}
+  (Session info: chrome=158.0.8127.108)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.9'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [e274d99983431dffc99e990b567370c8, findElement {value=//label[text()='Employee Name']/parent::div/following-sibling::div/div/div/input, using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.108, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\hp\AppData\Local\T...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53351}, goog:processID: 19972, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:53351/devtoo..., se:cdpVersion: 158.0.8127.108, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: e274d99983431dffc99e990b567370c8
+2026-12-05 00:15:34 [TestNG-test=OrangeHRMTest-4] WARN  ActionDriver - Failed to apply the border to an element: Unable to describe element due to error: no such element: Unable to locate element: {"method":"xpath","selector":"//label[text()='Employee Name']/parent::div/following-sibling::div/div/div/input"}
+  (Session info: chrome=158.0.8127.108)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.9'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [e274d99983431dffc99e990b567370c8, findElement {value=//label[text()='Employee Name']/parent::div/following-sibling::div/div/div/input, using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.108, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\hp\AppData\Local\T...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53351}, goog:processID: 19972, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:53351/devtoo..., se:cdpVersion: 158.0.8127.108, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: e274d99983431dffc99e990b567370c8
+2026-12-05 00:17:04 [TestNG-test=OrangeHRMTest-4] WARN  ActionDriver - Failed to apply the border to an element: Unable to describe element due to error: no such element: Unable to locate element: {"method":"xpath","selector":"//button[@type='submit']"}
+  (Session info: chrome=158.0.8127.108)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.9'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [e274d99983431dffc99e990b567370c8, findElement {value=//button[@type='submit'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.108, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\hp\AppData\Local\T...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53351}, goog:processID: 19972, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:53351/devtoo..., se:cdpVersion: 158.0.8127.108, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: e274d99983431dffc99e990b567370c8
+2026-12-05 00:19:05 [TestNG-test=OrangeHRMTest-4] WARN  ActionDriver - Failed to apply the border to an element: Unable to describe element due to error: no such element: Unable to locate element: {"method":"xpath","selector":"//button[@type='submit']"}
+  (Session info: chrome=158.0.8127.108)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.9'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [e274d99983431dffc99e990b567370c8, findElement {value=//button[@type='submit'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.108, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\hp\AppData\Local\T...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53351}, goog:processID: 19972, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:53351/devtoo..., se:cdpVersion: 158.0.8127.108, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: e274d99983431dffc99e990b567370c8
+2026-12-05 00:20:05 [TestNG-test=OrangeHRMTest-4] WARN  ActionDriver - Failed to apply the border to an element: Unable to describe element due to error: no such element: Unable to locate element: {"method":"xpath","selector":"//div[@class='oxd-table-card']/div/div[3]"}
+  (Session info: chrome=158.0.8127.108)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.9'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [e274d99983431dffc99e990b567370c8, findElement {value=//div[@class='oxd-table-card']/div/div[3], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.108, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\hp\AppData\Local\T...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53351}, goog:processID: 19972, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:53351/devtoo..., se:cdpVersion: 158.0.8127.108, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: e274d99983431dffc99e990b567370c8
+2026-12-05 00:22:19 [main] INFO  BaseClass - config.properties file loaded
+2026-12-05 00:22:22 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - ChromeDriver Instance is created.
+2026-12-05 00:22:24 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - WebDriver Initialized and Browser Maximized
+2026-12-05 00:22:24 [TestNG-test=OrangeHRMTest-1] TRACE BaseClass - This is a Trace message
+2026-12-05 00:22:24 [TestNG-test=OrangeHRMTest-1] DEBUG BaseClass - This is a debug message
+2026-12-05 00:22:24 [TestNG-test=OrangeHRMTest-1] WARN  BaseClass - This is a warm message
+2026-12-05 00:22:24 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - WebDriver Instance is created
+2026-12-05 00:22:24 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - Action driver initialised for thread :21
+2026-12-05 00:22:24 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - WebDriver Instance is created
+2026-12-05 00:22:24 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Applied the border with color greento element Element with name: username
+2026-12-05 00:22:24 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Entered text on Element with name: username-->admin1
+2026-12-05 00:22:24 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Applied the border with color greento element Element with name: password
+2026-12-05 00:22:24 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Entered text on Element with name: password-->admin123
+2026-12-05 00:22:25 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Applied the border with color greento element Element with text: Login
+2026-12-05 00:22:25 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - clicked an element-->Element with text: Login
+2026-12-05 00:22:25 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Applied the border with color greento element Element with text: Invalid credentials
+2026-12-05 00:22:25 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - text are Matching:Invalid credentialsequlsInvalid credentials
+2026-12-05 00:22:25 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - WebDriver instance is closed
+2026-12-05 00:22:26 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - ChromeDriver Instance is created.
+2026-12-05 00:22:28 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - WebDriver Initialized and Browser Maximized
+2026-12-05 00:22:28 [TestNG-test=OrangeHRMTest-1] TRACE BaseClass - This is a Trace message
+2026-12-05 00:22:28 [TestNG-test=OrangeHRMTest-1] DEBUG BaseClass - This is a debug message
+2026-12-05 00:22:28 [TestNG-test=OrangeHRMTest-1] WARN  BaseClass - This is a warm message
+2026-12-05 00:22:28 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - WebDriver Instance is created
+2026-12-05 00:22:28 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - Action driver initialised for thread :21
+2026-12-05 00:22:28 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - WebDriver Instance is created
+2026-12-05 00:22:28 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Applied the border with color greento element Element with name: username
+2026-12-05 00:22:29 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Entered text on Element with name: username-->orangehrm_laxmikanta97
+2026-12-05 00:22:29 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Applied the border with color greento element Element with name: password
+2026-12-05 00:22:29 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Entered text on Element with name: password-->Luvupk97@
+2026-12-05 00:22:29 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Applied the border with color greento element Element with text: Login
+2026-12-05 00:22:29 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - clicked an element-->Element with text: Login
+2026-12-05 00:22:59 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Applied the border with color greento element Element located using: By.xpath: //span[text()='Admin']
+2026-12-05 00:22:59 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Element is displayed Element located using: By.xpath: //span[text()='Admin']
+2026-12-05 00:23:00 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - WebDriver instance is closed
+2026-12-05 00:23:00 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - ChromeDriver Instance is created.
+2026-12-05 00:23:03 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - WebDriver Initialized and Browser Maximized
+2026-12-05 00:23:03 [TestNG-test=OrangeHRMTest-1] TRACE BaseClass - This is a Trace message
+2026-12-05 00:23:03 [TestNG-test=OrangeHRMTest-1] DEBUG BaseClass - This is a debug message
+2026-12-05 00:23:03 [TestNG-test=OrangeHRMTest-1] WARN  BaseClass - This is a warm message
+2026-12-05 00:23:03 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - WebDriver Instance is created
+2026-12-05 00:23:03 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - Action driver initialised for thread :21
+2026-12-05 00:23:03 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - WebDriver Instance is created
+2026-12-05 00:23:03 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Applied the border with color greento element Element with name: username
+2026-12-05 00:23:03 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Entered text on Element with name: username-->orangehrm_laxmikanta97
+2026-12-05 00:23:03 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Applied the border with color greento element Element with name: password
+2026-12-05 00:23:03 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Entered text on Element with name: password-->Luvupk97@
+2026-12-05 00:23:03 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Applied the border with color greento element Element with text: Login
+2026-12-05 00:23:03 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - clicked an element-->Element with text: Login
+2026-12-05 00:23:34 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Applied the border with color greento element Element located using: By.xpath: //span[text()='Admin']
+2026-12-05 00:23:34 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Element is displayed Element located using: By.xpath: //span[text()='Admin']
+2026-12-05 00:23:34 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - WebDriver instance is closed
+2026-12-05 00:23:35 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - ChromeDriver Instance is created.
+2026-12-05 00:23:37 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - WebDriver Initialized and Browser Maximized
+2026-12-05 00:23:37 [TestNG-test=OrangeHRMTest-1] TRACE BaseClass - This is a Trace message
+2026-12-05 00:23:37 [TestNG-test=OrangeHRMTest-1] DEBUG BaseClass - This is a debug message
+2026-12-05 00:23:37 [TestNG-test=OrangeHRMTest-1] WARN  BaseClass - This is a warm message
+2026-12-05 00:23:37 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - WebDriver Instance is created
+2026-12-05 00:23:37 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - Action driver initialised for thread :21
+2026-12-05 00:23:37 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - WebDriver Instance is created
+2026-12-05 00:23:37 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Applied the border with color greento element Element with name: username
+2026-12-05 00:23:37 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Entered text on Element with name: username-->orangehrm_laxmikanta97
+2026-12-05 00:23:37 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Applied the border with color greento element Element with name: password
+2026-12-05 00:23:37 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Entered text on Element with name: password-->Luvupk97@
+2026-12-05 00:23:37 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Applied the border with color greento element Element with text: Login
+2026-12-05 00:23:37 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - clicked an element-->Element with text: Login
+2026-12-05 00:24:08 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Applied the border with color greento element Element located using: By.xpath: //span[text()='Admin']
+2026-12-05 00:24:08 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Element is displayed Element located using: By.xpath: //span[text()='Admin']
+2026-12-05 00:24:08 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - WebDriver instance is closed
+2026-12-05 11:27:26 [main] INFO  BaseClass - config.properties file loaded
+2026-12-05 11:27:31 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - ChromeDriver Instance is created.
+2026-12-05 11:27:33 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - WebDriver Initialized and Browser Maximized
+2026-12-05 11:27:33 [TestNG-test=OrangeHRMTest-1] TRACE BaseClass - This is a Trace message
+2026-12-05 11:27:33 [TestNG-test=OrangeHRMTest-1] DEBUG BaseClass - This is a debug message
+2026-12-05 11:27:33 [TestNG-test=OrangeHRMTest-1] WARN  BaseClass - This is a warm message
+2026-12-05 11:27:33 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - WebDriver Instance is created
+2026-12-05 11:27:33 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - Action driver initialised for thread :21
+2026-12-05 11:27:33 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - WebDriver Instance is created
+2026-12-05 11:28:19 [main] INFO  BaseClass - config.properties file loaded
+2026-12-05 11:28:21 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - ChromeDriver Instance is created.
+2026-12-05 11:28:32 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - WebDriver Initialized and Browser Maximized
+2026-12-05 11:28:32 [TestNG-test=OrangeHRMTest-1] TRACE BaseClass - This is a Trace message
+2026-12-05 11:28:32 [TestNG-test=OrangeHRMTest-1] DEBUG BaseClass - This is a debug message
+2026-12-05 11:28:32 [TestNG-test=OrangeHRMTest-1] WARN  BaseClass - This is a warm message
+2026-12-05 11:28:32 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - WebDriver Instance is created
+2026-12-05 11:28:32 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - Action driver initialised for thread :20
+2026-12-05 11:28:32 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - WebDriver Instance is created
+2026-12-05 11:28:32 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Applied the border with color greento element Element with name: username
+2026-12-05 11:28:32 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Entered text on Element with name: username-->admin1
+2026-12-05 11:28:32 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Applied the border with color greento element Element with name: password
+2026-12-05 11:28:32 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Entered text on Element with name: password-->admin123
+2026-12-05 11:28:32 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Applied the border with color greento element Element with text: Login
+2026-12-05 11:28:33 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - clicked an element-->Element with text: Login
+2026-12-05 11:28:33 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Applied the border with color greento element Element with text: Invalid credentials
+2026-12-05 11:28:33 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - text are Matching:Invalid credentialsequlsInvalid credentials
+2026-12-05 11:28:34 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - WebDriver instance is closed
+2026-12-05 11:28:35 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - ChromeDriver Instance is created.
+2026-12-05 11:28:38 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - WebDriver Initialized and Browser Maximized
+2026-12-05 11:28:38 [TestNG-test=OrangeHRMTest-1] TRACE BaseClass - This is a Trace message
+2026-12-05 11:28:38 [TestNG-test=OrangeHRMTest-1] DEBUG BaseClass - This is a debug message
+2026-12-05 11:28:38 [TestNG-test=OrangeHRMTest-1] WARN  BaseClass - This is a warm message
+2026-12-05 11:28:38 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - WebDriver Instance is created
+2026-12-05 11:28:38 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - Action driver initialised for thread :20
+2026-12-05 11:28:38 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - WebDriver Instance is created
+2026-12-05 11:28:38 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Applied the border with color greento element Element with name: username
+2026-12-05 11:28:38 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Entered text on Element with name: username-->orangehrm_laxmikanta97
+2026-12-05 11:28:38 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Applied the border with color greento element Element with name: password
+2026-12-05 11:28:38 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Entered text on Element with name: password-->Luvupk97@
+2026-12-05 11:28:38 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Applied the border with color greento element Element with text: Login
+2026-12-05 11:28:38 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - clicked an element-->Element with text: Login
+2026-12-05 11:28:42 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Applied the border with color greento element Element with text: Admin
+2026-12-05 11:28:42 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Element is displayed Element with text: Admin
+2026-12-05 11:28:43 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Applied the border with color greento element Element with text: Laxmikanta m
+2026-12-05 11:28:43 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - clicked an element-->Element with text: Laxmikanta m
+2026-12-05 11:28:43 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Applied the border with color greento element Element with text: Logout
+2026-12-05 11:28:45 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - clicked an element-->Element with text: Logout
+2026-12-05 11:28:47 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - WebDriver instance is closed
+2026-12-05 11:34:54 [main] INFO  BaseClass - config.properties file loaded
+2026-12-05 11:34:56 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - ChromeDriver Instance is created.
+2026-12-05 11:34:59 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - WebDriver Initialized and Browser Maximized
+2026-12-05 11:34:59 [TestNG-test=OrangeHRMTest-1] TRACE BaseClass - This is a Trace message
+2026-12-05 11:34:59 [TestNG-test=OrangeHRMTest-1] DEBUG BaseClass - This is a debug message
+2026-12-05 11:34:59 [TestNG-test=OrangeHRMTest-1] WARN  BaseClass - This is a warm message
+2026-12-05 11:34:59 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - WebDriver Instance is created
+2026-12-05 11:34:59 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - Action driver initialised for thread :21
+2026-12-05 11:34:59 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - WebDriver Instance is created
+2026-12-05 11:34:59 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Applied the border with color greento element Element with name: username
+2026-12-05 11:34:59 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Entered text on Element with name: username-->admin1
+2026-12-05 11:34:59 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Applied the border with color greento element Element with name: password
+2026-12-05 11:34:59 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Entered text on Element with name: password-->admin123
+2026-12-05 11:34:59 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Applied the border with color greento element Element with text: Login
+2026-12-05 11:34:59 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - clicked an element-->Element with text: Login
+2026-12-05 11:35:00 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Applied the border with color greento element Element with text: Invalid credentials
+2026-12-05 11:35:00 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - text are Matching:Invalid credentialsequlsInvalid credentials
+2026-12-05 11:35:00 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - WebDriver instance is closed
+2026-12-05 11:35:01 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - ChromeDriver Instance is created.
+2026-12-05 11:35:03 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - WebDriver Initialized and Browser Maximized
+2026-12-05 11:35:03 [TestNG-test=OrangeHRMTest-1] TRACE BaseClass - This is a Trace message
+2026-12-05 11:35:03 [TestNG-test=OrangeHRMTest-1] DEBUG BaseClass - This is a debug message
+2026-12-05 11:35:03 [TestNG-test=OrangeHRMTest-1] WARN  BaseClass - This is a warm message
+2026-12-05 11:35:03 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - WebDriver Instance is created
+2026-12-05 11:35:03 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - Action driver initialised for thread :21
+2026-12-05 11:35:03 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - WebDriver Instance is created
+2026-12-05 11:35:03 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Applied the border with color greento element Element with name: username
+2026-12-05 11:35:03 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Entered text on Element with name: username-->orangehrm_laxmikanta97
+2026-12-05 11:35:03 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Applied the border with color greento element Element with name: password
+2026-12-05 11:35:03 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Entered text on Element with name: password-->Luvupk97@
+2026-12-05 11:35:04 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Applied the border with color greento element Element with text: Login
+2026-12-05 11:35:04 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - clicked an element-->Element with text: Login
+2026-12-05 11:35:34 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Applied the border with color greento element Element located using: By.xpath: //span[text()='Admin']
+2026-12-05 11:35:34 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Element is displayed Element located using: By.xpath: //span[text()='Admin']
+2026-12-05 11:35:35 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - WebDriver instance is closed
+2026-12-05 11:35:35 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - ChromeDriver Instance is created.
+2026-12-05 11:35:38 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - WebDriver Initialized and Browser Maximized
+2026-12-05 11:35:38 [TestNG-test=OrangeHRMTest-1] TRACE BaseClass - This is a Trace message
+2026-12-05 11:35:38 [TestNG-test=OrangeHRMTest-1] DEBUG BaseClass - This is a debug message
+2026-12-05 11:35:38 [TestNG-test=OrangeHRMTest-1] WARN  BaseClass - This is a warm message
+2026-12-05 11:35:38 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - WebDriver Instance is created
+2026-12-05 11:35:38 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - Action driver initialised for thread :21
+2026-12-05 11:35:38 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - WebDriver Instance is created
+2026-12-05 11:35:38 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Applied the border with color greento element Element with name: username
+2026-12-05 11:35:38 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Entered text on Element with name: username-->orangehrm_laxmikanta97
+2026-12-05 11:35:38 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Applied the border with color greento element Element with name: password
+2026-12-05 11:35:38 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Entered text on Element with name: password-->Luvupk97@
+2026-12-05 11:35:38 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Applied the border with color greento element Element with text: Login
+2026-12-05 11:35:38 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - clicked an element-->Element with text: Login
+2026-12-05 11:36:08 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Applied the border with color greento element Element located using: By.xpath: //span[text()='Admin']
+2026-12-05 11:36:08 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Element is displayed Element located using: By.xpath: //span[text()='Admin']
+2026-12-05 11:36:09 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - WebDriver instance is closed
+2026-12-05 11:36:09 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - ChromeDriver Instance is created.
+2026-12-05 11:36:12 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - WebDriver Initialized and Browser Maximized
+2026-12-05 11:36:12 [TestNG-test=OrangeHRMTest-1] TRACE BaseClass - This is a Trace message
+2026-12-05 11:36:12 [TestNG-test=OrangeHRMTest-1] DEBUG BaseClass - This is a debug message
+2026-12-05 11:36:12 [TestNG-test=OrangeHRMTest-1] WARN  BaseClass - This is a warm message
+2026-12-05 11:36:12 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - WebDriver Instance is created
+2026-12-05 11:36:12 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - Action driver initialised for thread :21
+2026-12-05 11:36:12 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - WebDriver Instance is created
+2026-12-05 11:36:12 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Applied the border with color greento element Element with name: username
+2026-12-05 11:36:12 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Entered text on Element with name: username-->orangehrm_laxmikanta97
+2026-12-05 11:36:12 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Applied the border with color greento element Element with name: password
+2026-12-05 11:36:12 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Entered text on Element with name: password-->Luvupk97@
+2026-12-05 11:36:12 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Applied the border with color greento element Element with text: Login
+2026-12-05 11:36:12 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - clicked an element-->Element with text: Login
+2026-12-05 11:36:42 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Applied the border with color greento element Element located using: By.xpath: //span[text()='Admin']
+2026-12-05 11:36:42 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Element is displayed Element located using: By.xpath: //span[text()='Admin']
+2026-12-05 11:36:43 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - WebDriver instance is closed
+2026-12-05 11:49:57 [main] INFO  BaseClass - config.properties file loaded
+2026-12-05 11:50:00 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - ChromeDriver Instance is created.
+2026-12-05 11:50:03 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - WebDriver Initialized and Browser Maximized
+2026-12-05 11:50:03 [TestNG-test=OrangeHRMTest-1] TRACE BaseClass - This is a Trace message
+2026-12-05 11:50:03 [TestNG-test=OrangeHRMTest-1] DEBUG BaseClass - This is a debug message
+2026-12-05 11:50:03 [TestNG-test=OrangeHRMTest-1] WARN  BaseClass - This is a warm message
+2026-12-05 11:50:03 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - WebDriver Instance is created
+2026-12-05 11:50:03 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - Action driver initialised for thread :20
+2026-12-05 11:50:03 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - WebDriver Instance is created
+2026-12-05 11:50:03 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Applied the border with color greento element Element with name: username
+2026-12-05 11:50:03 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Entered text on Element with name: username-->admin1
+2026-12-05 11:50:03 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Applied the border with color greento element Element with name: password
+2026-12-05 11:50:03 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Entered text on Element with name: password-->admin123
+2026-12-05 11:50:03 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Applied the border with color greento element Element with text: Login
+2026-12-05 11:50:03 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - clicked an element-->Element with text: Login
+2026-12-05 11:50:04 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Applied the border with color greento element Element with text: Invalid credentials
+2026-12-05 11:50:04 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - text are Matching:Invalid credentialsequlsInvalid credentials
+2026-12-05 11:50:04 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - WebDriver instance is closed
+2026-12-05 11:50:05 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - ChromeDriver Instance is created.
+2026-12-05 11:50:07 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - WebDriver Initialized and Browser Maximized
+2026-12-05 11:50:07 [TestNG-test=OrangeHRMTest-1] TRACE BaseClass - This is a Trace message
+2026-12-05 11:50:07 [TestNG-test=OrangeHRMTest-1] DEBUG BaseClass - This is a debug message
+2026-12-05 11:50:07 [TestNG-test=OrangeHRMTest-1] WARN  BaseClass - This is a warm message
+2026-12-05 11:50:07 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - WebDriver Instance is created
+2026-12-05 11:50:07 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - Action driver initialised for thread :20
+2026-12-05 11:50:07 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - WebDriver Instance is created
+2026-12-05 11:50:07 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Applied the border with color greento element Element with name: username
+2026-12-05 11:50:07 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Entered text on Element with name: username-->orangehrm_laxmikanta97
+2026-12-05 11:50:07 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Applied the border with color greento element Element with name: password
+2026-12-05 11:50:07 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Entered text on Element with name: password-->Luvupk97@
+2026-12-05 11:50:07 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Applied the border with color greento element Element with text: Login
+2026-12-05 11:50:08 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - clicked an element-->Element with text: Login
+2026-12-05 11:50:38 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Applied the border with color greento element Element located using: By.xpath: //span[text()='Admin']
+2026-12-05 11:50:38 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Element is displayed Element located using: By.xpath: //span[text()='Admin']
+2026-12-05 11:50:38 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - WebDriver instance is closed
+2026-12-05 11:50:39 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - ChromeDriver Instance is created.
+2026-12-05 11:50:41 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - WebDriver Initialized and Browser Maximized
+2026-12-05 11:50:41 [TestNG-test=OrangeHRMTest-1] TRACE BaseClass - This is a Trace message
+2026-12-05 11:50:41 [TestNG-test=OrangeHRMTest-1] DEBUG BaseClass - This is a debug message
+2026-12-05 11:50:41 [TestNG-test=OrangeHRMTest-1] WARN  BaseClass - This is a warm message
+2026-12-05 11:50:41 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - WebDriver Instance is created
+2026-12-05 11:50:41 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - Action driver initialised for thread :20
+2026-12-05 11:50:41 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - WebDriver Instance is created
+2026-12-05 11:50:41 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Applied the border with color greento element Element with name: username
+2026-12-05 11:50:41 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Entered text on Element with name: username-->orangehrm_laxmikanta97
+2026-12-05 11:50:41 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Applied the border with color greento element Element with name: password
+2026-12-05 11:50:42 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Entered text on Element with name: password-->Luvupk97@
+2026-12-05 11:50:42 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Applied the border with color greento element Element with text: Login
+2026-12-05 11:50:42 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - clicked an element-->Element with text: Login
+2026-12-05 11:51:12 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Applied the border with color greento element Element located using: By.xpath: //span[text()='Admin']
+2026-12-05 11:51:12 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Element is displayed Element located using: By.xpath: //span[text()='Admin']
+2026-12-05 11:51:12 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - WebDriver instance is closed
+2026-12-05 11:51:13 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - ChromeDriver Instance is created.
+2026-12-05 11:51:15 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - WebDriver Initialized and Browser Maximized
+2026-12-05 11:51:15 [TestNG-test=OrangeHRMTest-1] TRACE BaseClass - This is a Trace message
+2026-12-05 11:51:15 [TestNG-test=OrangeHRMTest-1] DEBUG BaseClass - This is a debug message
+2026-12-05 11:51:15 [TestNG-test=OrangeHRMTest-1] WARN  BaseClass - This is a warm message
+2026-12-05 11:51:15 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - WebDriver Instance is created
+2026-12-05 11:51:15 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - Action driver initialised for thread :20
+2026-12-05 11:51:15 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - WebDriver Instance is created
+2026-12-05 11:51:16 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Applied the border with color greento element Element with name: username
+2026-12-05 11:51:16 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Entered text on Element with name: username-->orangehrm_laxmikanta97
+2026-12-05 11:51:16 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Applied the border with color greento element Element with name: password
+2026-12-05 11:51:16 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Entered text on Element with name: password-->Luvupk97@
+2026-12-05 11:51:16 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Applied the border with color greento element Element with text: Login
+2026-12-05 11:51:16 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - clicked an element-->Element with text: Login
+2026-12-05 11:51:46 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Applied the border with color greento element Element located using: By.xpath: //span[text()='Admin']
+2026-12-05 11:51:46 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Element is displayed Element located using: By.xpath: //span[text()='Admin']
+2026-12-05 11:51:47 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - WebDriver instance is closed
+2026-12-05 11:59:55 [main] INFO  BaseClass - config.properties file loaded
+2026-12-05 11:59:58 [TestNG-test-OrangeHRMTest-1] INFO  BaseClass - ChromeDriver Instance is created.
+2026-12-05 12:00:01 [TestNG-test-OrangeHRMTest-1] INFO  BaseClass - WebDriver Initialized and Browser Maximized
+2026-12-05 12:00:01 [TestNG-test-OrangeHRMTest-1] TRACE BaseClass - This is a Trace message
+2026-12-05 12:00:01 [TestNG-test-OrangeHRMTest-1] DEBUG BaseClass - This is a debug message
+2026-12-05 12:00:01 [TestNG-test-OrangeHRMTest-1] WARN  BaseClass - This is a warm message
+2026-12-05 12:00:01 [TestNG-test-OrangeHRMTest-1] INFO  ActionDriver - WebDriver Instance is created
+2026-12-05 12:00:01 [TestNG-test-OrangeHRMTest-1] INFO  BaseClass - Action driver initialised for thread :23
+2026-12-05 12:00:01 [TestNG-test-OrangeHRMTest-1] INFO  ActionDriver - WebDriver Instance is created
+2026-12-05 12:00:01 [TestNG-test-OrangeHRMTest-1] INFO  ActionDriver - Applied the border with color greento element Element with name: username
+2026-12-05 12:00:01 [TestNG-test-OrangeHRMTest-1] INFO  ActionDriver - Entered text on Element with name: username-->admin1
+2026-12-05 12:00:01 [TestNG-test-OrangeHRMTest-1] INFO  ActionDriver - Applied the border with color greento element Element with name: password
+2026-12-05 12:00:02 [TestNG-test-OrangeHRMTest-1] INFO  ActionDriver - Entered text on Element with name: password-->admin123
+2026-12-05 12:00:02 [TestNG-test-OrangeHRMTest-1] INFO  ActionDriver - Applied the border with color greento element Element with text: Login
+2026-12-05 12:00:02 [TestNG-test-OrangeHRMTest-1] INFO  ActionDriver - clicked an element-->Element with text: Login
+2026-12-05 12:00:03 [TestNG-test-OrangeHRMTest-1] INFO  ActionDriver - Applied the border with color greento element Element with text: Invalid credentials
+2026-12-05 12:00:03 [TestNG-test-OrangeHRMTest-1] INFO  ActionDriver - text are Matching:Invalid credentialsequlsInvalid credentials
+2026-12-05 12:00:03 [TestNG-test-OrangeHRMTest-1] INFO  BaseClass - WebDriver instance is closed
+2026-12-05 12:00:04 [TestNG-test-OrangeHRMTest-1] INFO  BaseClass - ChromeDriver Instance is created.
+2026-12-05 12:00:06 [TestNG-test-OrangeHRMTest-1] INFO  BaseClass - WebDriver Initialized and Browser Maximized
+2026-12-05 12:00:06 [TestNG-test-OrangeHRMTest-1] TRACE BaseClass - This is a Trace message
+2026-12-05 12:00:06 [TestNG-test-OrangeHRMTest-1] DEBUG BaseClass - This is a debug message
+2026-12-05 12:00:06 [TestNG-test-OrangeHRMTest-1] WARN  BaseClass - This is a warm message
+2026-12-05 12:00:06 [TestNG-test-OrangeHRMTest-1] INFO  ActionDriver - WebDriver Instance is created
+2026-12-05 12:00:06 [TestNG-test-OrangeHRMTest-1] INFO  BaseClass - Action driver initialised for thread :23
+2026-12-05 12:00:06 [TestNG-test-OrangeHRMTest-1] INFO  ActionDriver - WebDriver Instance is created
+2026-12-05 12:00:06 [TestNG-test-OrangeHRMTest-1] INFO  ActionDriver - Applied the border with color greento element Element with name: username
+2026-12-05 12:00:06 [TestNG-test-OrangeHRMTest-1] INFO  ActionDriver - Entered text on Element with name: username-->orangehrm_laxmikanta97
+2026-12-05 12:00:06 [TestNG-test-OrangeHRMTest-1] INFO  ActionDriver - Applied the border with color greento element Element with name: password
+2026-12-05 12:00:06 [TestNG-test-OrangeHRMTest-1] INFO  ActionDriver - Entered text on Element with name: password-->Luvupk97@
+2026-12-05 12:00:06 [TestNG-test-OrangeHRMTest-1] INFO  ActionDriver - Applied the border with color greento element Element with text: Login
+2026-12-05 12:00:07 [TestNG-test-OrangeHRMTest-1] INFO  ActionDriver - clicked an element-->Element with text: Login
+2026-12-05 12:00:37 [TestNG-test-OrangeHRMTest-1] INFO  ActionDriver - Applied the border with color greento element Element located using: By.xpath: //span[text()='Admin']
+2026-12-05 12:00:37 [TestNG-test-OrangeHRMTest-1] INFO  ActionDriver - Element is displayed Element located using: By.xpath: //span[text()='Admin']
+2026-12-05 12:00:37 [TestNG-test-OrangeHRMTest-1] INFO  BaseClass - WebDriver instance is closed
+2026-12-05 12:00:38 [TestNG-test-OrangeHRMTest-1] INFO  BaseClass - ChromeDriver Instance is created.
+2026-12-05 12:00:40 [TestNG-test-OrangeHRMTest-1] INFO  BaseClass - WebDriver Initialized and Browser Maximized
+2026-12-05 12:00:40 [TestNG-test-OrangeHRMTest-1] TRACE BaseClass - This is a Trace message
+2026-12-05 12:00:40 [TestNG-test-OrangeHRMTest-1] DEBUG BaseClass - This is a debug message
+2026-12-05 12:00:40 [TestNG-test-OrangeHRMTest-1] WARN  BaseClass - This is a warm message
+2026-12-05 12:00:40 [TestNG-test-OrangeHRMTest-1] INFO  ActionDriver - WebDriver Instance is created
+2026-12-05 12:00:40 [TestNG-test-OrangeHRMTest-1] INFO  BaseClass - Action driver initialised for thread :23
+2026-12-05 12:00:40 [TestNG-test-OrangeHRMTest-1] INFO  ActionDriver - WebDriver Instance is created
+2026-12-05 12:00:40 [TestNG-test-OrangeHRMTest-1] INFO  ActionDriver - Applied the border with color greento element Element with name: username
+2026-12-05 12:00:40 [TestNG-test-OrangeHRMTest-1] INFO  ActionDriver - Entered text on Element with name: username-->orangehrm_laxmikanta97
+2026-12-05 12:00:40 [TestNG-test-OrangeHRMTest-1] INFO  ActionDriver - Applied the border with color greento element Element with name: password
+2026-12-05 12:00:41 [TestNG-test-OrangeHRMTest-1] INFO  ActionDriver - Entered text on Element with name: password-->Luvupk97@
+2026-12-05 12:00:41 [TestNG-test-OrangeHRMTest-1] INFO  ActionDriver - Applied the border with color greento element Element with text: Login
+2026-12-05 12:00:41 [TestNG-test-OrangeHRMTest-1] INFO  ActionDriver - clicked an element-->Element with text: Login
+2026-12-05 12:01:11 [TestNG-test-OrangeHRMTest-1] INFO  ActionDriver - Applied the border with color greento element Element located using: By.xpath: //span[text()='Admin']
+2026-12-05 12:01:11 [TestNG-test-OrangeHRMTest-1] INFO  ActionDriver - Element is displayed Element located using: By.xpath: //span[text()='Admin']
+2026-12-05 12:01:11 [TestNG-test-OrangeHRMTest-1] INFO  BaseClass - WebDriver instance is closed
+2026-12-05 12:01:12 [TestNG-test-OrangeHRMTest-1] INFO  BaseClass - ChromeDriver Instance is created.
+2026-12-05 12:01:14 [TestNG-test-OrangeHRMTest-1] INFO  BaseClass - WebDriver Initialized and Browser Maximized
+2026-12-05 12:01:14 [TestNG-test-OrangeHRMTest-1] TRACE BaseClass - This is a Trace message
+2026-12-05 12:01:14 [TestNG-test-OrangeHRMTest-1] DEBUG BaseClass - This is a debug message
+2026-12-05 12:01:14 [TestNG-test-OrangeHRMTest-1] WARN  BaseClass - This is a warm message
+2026-12-05 12:01:14 [TestNG-test-OrangeHRMTest-1] INFO  ActionDriver - WebDriver Instance is created
+2026-12-05 12:01:14 [TestNG-test-OrangeHRMTest-1] INFO  BaseClass - Action driver initialised for thread :23
+2026-12-05 12:01:14 [TestNG-test-OrangeHRMTest-1] INFO  ActionDriver - WebDriver Instance is created
+2026-12-05 12:01:14 [TestNG-test-OrangeHRMTest-1] INFO  ActionDriver - Applied the border with color greento element Element with name: username
+2026-12-05 12:01:15 [TestNG-test-OrangeHRMTest-1] INFO  ActionDriver - Entered text on Element with name: username-->orangehrm_laxmikanta97
+2026-12-05 12:01:15 [TestNG-test-OrangeHRMTest-1] INFO  ActionDriver - Applied the border with color greento element Element with name: password
+2026-12-05 12:01:15 [TestNG-test-OrangeHRMTest-1] INFO  ActionDriver - Entered text on Element with name: password-->Luvupk97@
+2026-12-05 12:01:15 [TestNG-test-OrangeHRMTest-1] INFO  ActionDriver - Applied the border with color greento element Element with text: Login
+2026-12-05 12:01:15 [TestNG-test-OrangeHRMTest-1] INFO  ActionDriver - clicked an element-->Element with text: Login
+2026-12-05 12:01:45 [TestNG-test-OrangeHRMTest-1] INFO  ActionDriver - Applied the border with color greento element Element located using: By.xpath: //span[text()='Admin']
+2026-12-05 12:01:45 [TestNG-test-OrangeHRMTest-1] INFO  ActionDriver - Element is displayed Element located using: By.xpath: //span[text()='Admin']
+2026-12-05 12:01:45 [TestNG-test-OrangeHRMTest-1] INFO  BaseClass - WebDriver instance is closed
+2026-12-05 12:05:35 [main] INFO  BaseClass - config.properties file loaded
+2026-12-05 12:05:36 [TestNG-test-OrangeHRMTest-1] INFO  BaseClass - ChromeDriver Instance is created.
+2026-12-05 12:05:39 [TestNG-test-OrangeHRMTest-1] INFO  BaseClass - WebDriver Initialized and Browser Maximized
+2026-12-05 12:05:39 [TestNG-test-OrangeHRMTest-1] TRACE BaseClass - This is a Trace message
+2026-12-05 12:05:39 [TestNG-test-OrangeHRMTest-1] DEBUG BaseClass - This is a debug message
+2026-12-05 12:05:39 [TestNG-test-OrangeHRMTest-1] WARN  BaseClass - This is a warm message
+2026-12-05 12:05:39 [TestNG-test-OrangeHRMTest-1] INFO  ActionDriver - WebDriver Instance is created
+2026-12-05 12:05:39 [TestNG-test-OrangeHRMTest-1] INFO  BaseClass - Action driver initialised for thread :20
+2026-12-05 12:05:39 [TestNG-test-OrangeHRMTest-1] INFO  BaseClass - WebDriver instance is closed
